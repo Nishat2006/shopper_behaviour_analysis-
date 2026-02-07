@@ -1,0 +1,5 @@
+segment_name,persona_title,core_motivation,key_traits,category_behavior,buying_trigger,risk
+Smart Savers,Value-Driven Deal Hunters,Maximize value for money,"Highly price sensitive, waits for discounts",Over-indexes on Footwear & Outerwear during sales,"Discounts, bundles, seasonal offers",Churn if discounts are removed
+Explorers,Curious Trend Explorers,Discover new and varied products,"High category diversity, novelty seeking","Balanced spend, avoids high-commitment categories","New arrivals, trending items",Low engagement with repetitive catalogs
+Brand Loyalists,Trust-Based Brand Loyalists,Stick to familiar and trusted brands,"High repeat purchases, low exploration","Stable category distribution, brand-first decisions","Brand launches, loyalty rewards",Brand trust erosion
+Premium Quality Seekers,Quality-First Premium Buyers,Buy durable and high-quality products,"Low price sensitivity, review-driven",Over-indexes on Outerwear & Accessories,"Quality proof, materials, reviews",Perceived quality downgrade
